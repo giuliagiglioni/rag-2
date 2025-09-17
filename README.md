@@ -1,1 +1,3 @@
 # rag-2
+
+https://python.langchain.com/docs/tutorials/qa_chat_history/
